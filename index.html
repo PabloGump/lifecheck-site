@@ -49,7 +49,7 @@ form.signup input[type=email]:focus{outline:2px solid var(--green);outline-offse
 .btn:hover{text-decoration:none;filter:brightness(1.05)} .btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .btn[disabled]{opacity:.6;cursor:default}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.note{font-size:14px;color:var(--faint);margin-top:12px} .note.ok{color:var(--green)} .note.err{color:#FCA5A5}
+.note{font-size:14px;color:var(--faint);margin-top:12px} .update-note{color:var(--green);font-size:15px;margin-top:6px} .note.ok{color:var(--green)} .note.err{color:#FCA5A5}
 [data-mode=prelaunch] .live-only,[data-mode=live] .pre-only{display:none!important}
 section{padding-block:72px}
 section.alt{background:var(--ground)}
@@ -132,7 +132,8 @@ footer a{color:var(--mut)}
         <p class="note" aria-live="polite">Coming soon to iPhone. One email on launch day, nothing else.</p>
       </div>
       <div class="live-only btn-row"><a class="btn store-link" href="#">Get LifeCheck on the App Store</a>
-        <p class="note">Free on iPhone and Apple Watch.</p></div>
+        <p class="note">Free on iPhone and Apple Watch.</p>
+        <p class="note update-note">Just updated: we’ve been fixing bugs and making the whole app easier to use.</p></div>
     </div>
     <div class="hero-shot"><img src="/assets/m-home.webp" alt="LifeCheck Home: the Life Score, the streak, the best next task and today's program step" width="700" height="1242" fetchpriority="high"></div>
   </div>
